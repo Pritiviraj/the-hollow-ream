@@ -1,0 +1,92 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #0b0d17;
+  color: #e6e8f0;
+  overflow: hidden;
+}
+
+.app {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.diagnostics {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  width: 340px;
+  max-width: calc(100% - 32px);
+  padding: 14px 16px;
+  background: rgba(11, 13, 23, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  pointer-events: none;
+}
+
+.diagnostics h1 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.diagnostics .subtitle {
+  margin: 0 0 10px;
+  opacity: 0.65;
+}
+
+.diagnostics ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.diagnostics li {
+  display: flex;
+  gap: 8px;
+}
+
+.diagnostics li.ok .icon {
+  color: #4ade80;
+}
+
+.diagnostics li.pending .icon {
+  color: #fbbf24;
+}
+
+.diagnostics .detail {
+  margin-left: auto;
+  max-width: 190px;
+  text-align: right;
+  opacity: 0.7;
+  overflow-wrap: anywhere;
+}
+
+.diagnostics .warning {
+  margin: 10px 0 0;
+  color: #fbbf24;
+}
+
+.diagnostics .hint {
+  margin: 10px 0 0;
+  font-size: 12px;
+  opacity: 0.55;
+}
